@@ -502,25 +502,25 @@
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "J1"
-				(at 1.2701 -3.81 90)
+			(property "Reference" "J"
+				(at -5.08 5.7234 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left bottom)
 				)
 			)
 			(property "Value" "XT60PW-M"
-				(at -1.2699 -3.81 90)
+				(at -5.08 -5.0923 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify right)
+					(justify left bottom)
 				)
 			)
-			(property "Footprint" "iclr:AMASS_XT60PW-M"
+			(property "Footprint" "AMASS_XT60PW-M"
 				(at 0 0 0)
 				(effects
 					(font
@@ -600,8 +600,6 @@
 						(type background)
 					)
 				)
-			)
-			(symbol "XT60PW-M_1_1_0"
 				(pin passive line
 					(at -10.16 2.54 0)
 					(length 5.08)
@@ -612,7 +610,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "1"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -630,7 +628,439 @@
 							)
 						)
 					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "XT60PW-M_2"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -5.08 5.7234 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "XT60PW-M"
+				(at -5.08 -5.0923 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "AMASS_XT60PW-M"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "STANDARD" "Manufacturer recommendations"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "AMASS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "PARTREV" "V1.2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "8.4 mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "XT60PW-M_2_0_0"
+				(rectangle
+					(start -5.08 -2.54)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 5.08)
+					(name "+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
 					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name "-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "XT60PW-M_3"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -5.08 5.7234 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "XT60PW-M"
+				(at -5.08 -5.0923 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "AMASS_XT60PW-M"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "STANDARD" "Manufacturer recommendations"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "AMASS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "PARTREV" "V1.2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "8.4 mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "XT60PW-M_3_0_0"
+				(rectangle
+					(start -5.08 -2.54)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 5.08)
+					(name "+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name "-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "XT60PW-M_4"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at -5.08 5.7234 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "XT60PW-M"
+				(at -5.08 -5.0923 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "AMASS_XT60PW-M"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "STANDARD" "Manufacturer recommendations"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MANUFACTURER" "AMASS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "PARTREV" "V1.2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "8.4 mm"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "XT60PW-M_4_0_0"
+				(rectangle
+					(start -5.08 -2.54)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at -10.16 2.54 0)
+					(length 5.08)
+					(name "+"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name "-"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -758,7 +1188,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "1"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -776,7 +1206,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -809,6 +1239,12 @@
 		(uuid "bdb7c019-7d55-4806-8001-954ab9c64c47")
 	)
 	(junction
+		(at 161.29 107.95)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "001d7e09-558d-40af-9062-42e023bf610c")
+	)
+	(junction
 		(at 135.89 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -821,22 +1257,10 @@
 		(uuid "24744523-82c0-4ec6-bb7b-e632e232e1a9")
 	)
 	(junction
-		(at 161.29 105.41)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2f5a4ad4-7df0-4036-b77f-726eb2e90472")
-	)
-	(junction
 		(at 71.12 105.41)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "402e1a96-d5d2-4b55-91a1-297596d2e122")
-	)
-	(junction
-		(at 135.89 107.95)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "40911cae-3782-402c-ab63-2961538dd592")
 	)
 	(junction
 		(at 76.2 105.41)
@@ -845,10 +1269,10 @@
 		(uuid "5aec7625-5d8b-472e-8eb1-b36c3cae0cb2")
 	)
 	(junction
-		(at 93.98 107.95)
+		(at 119.38 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "84d3435d-324c-4272-89f9-2193c585beef")
+		(uuid "9126de66-ca8c-4405-9500-0afa7a8a3771")
 	)
 	(junction
 		(at 119.38 90.17)
@@ -856,9 +1280,25 @@
 		(color 0 0 0 0)
 		(uuid "a645f342-e7d1-41a2-8a83-72ad3cbd87c9")
 	)
+	(junction
+		(at 135.89 105.41)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d0366549-22f9-478b-95d8-d35d2f00cf89")
+	)
 	(no_connect
 		(at 222.25 105.41)
 		(uuid "85c345bf-4268-4b89-bd28-c7dafff45866")
+	)
+	(wire
+		(pts
+			(xy 93.98 88.9) (xy 93.98 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0627a43d-d85d-4b6e-b49a-7542bac10a10")
 	)
 	(wire
 		(pts
@@ -872,16 +1312,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 107.95) (xy 135.89 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1aa66f17-8a42-4ff5-8aef-2803d8a71ccb")
-	)
-	(wire
-		(pts
 			(xy 73.66 105.41) (xy 73.66 107.95)
 		)
 		(stroke
@@ -892,6 +1322,26 @@
 	)
 	(wire
 		(pts
+			(xy 135.89 105.41) (xy 167.64 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ac7e468-b92a-4991-8935-d3511820db21")
+	)
+	(wire
+		(pts
+			(xy 135.89 101.6) (xy 135.89 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33ad93e2-16df-4a66-b21c-88cb752820b5")
+	)
+	(wire
+		(pts
 			(xy 158.75 90.17) (xy 158.75 88.9)
 		)
 		(stroke
@@ -899,16 +1349,6 @@
 			(type default)
 		)
 		(uuid "4e69c161-9eb1-4dd2-ae4f-5e30ecf5e231")
-	)
-	(wire
-		(pts
-			(xy 161.29 88.9) (xy 161.29 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "55427493-f6fb-4971-b676-fdfe46ab442a")
 	)
 	(wire
 		(pts
@@ -992,16 +1432,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 101.6) (xy 135.89 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "94188c10-0189-4671-80ec-8f0b43839e2e")
-	)
-	(wire
-		(pts
 			(xy 73.66 105.41) (xy 76.2 105.41)
 		)
 		(stroke
@@ -1012,7 +1442,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 105.41) (xy 161.29 105.41)
+			(xy 119.38 107.95) (xy 161.29 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1022,17 +1452,17 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 88.9) (xy 93.98 107.95)
+			(xy 73.66 107.95) (xy 119.38 107.95)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b1e04286-822b-40a6-82f8-64d1caba9d90")
+		(uuid "ba85cfa9-77a7-4c3b-a64e-45b919db8e66")
 	)
 	(wire
 		(pts
-			(xy 161.29 105.41) (xy 167.64 105.41)
+			(xy 161.29 107.95) (xy 167.64 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1049,26 +1479,6 @@
 			(type default)
 		)
 		(uuid "d6a4613f-de66-405b-bdd7-f212d9e4c1a8")
-	)
-	(wire
-		(pts
-			(xy 135.89 107.95) (xy 167.64 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db476043-83da-4eb7-8ca5-43435f52b364")
-	)
-	(wire
-		(pts
-			(xy 73.66 107.95) (xy 93.98 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dc2c199a-3427-473b-b77c-29189599365d")
 	)
 	(wire
 		(pts
@@ -1112,6 +1522,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 88.9) (xy 161.29 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1907484-092e-4e24-8950-81d5770679bc")
+	)
+	(wire
+		(pts
 			(xy 119.38 90.17) (xy 119.38 93.98)
 		)
 		(stroke
@@ -1122,7 +1542,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 101.6) (xy 119.38 105.41)
+			(xy 119.38 101.6) (xy 119.38 107.95)
 		)
 		(stroke
 			(width 0)
@@ -1140,6 +1560,16 @@
 		)
 		(uuid "e7b12568-e42e-4954-a889-1d23cb9e76d2")
 	)
+	(wire
+		(pts
+			(xy 93.98 105.41) (xy 135.89 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eda677c2-1d30-49f4-9b26-526ce600e6ad")
+	)
 	(symbol
 		(lib_name "XT60PW-M_1")
 		(lib_id "iclr:XT60PW-M")
@@ -1151,7 +1581,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1761d2e0-b6b7-42ff-9341-e0d879f9d07e")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 165.1 77.4699 90)
 			(effects
 				(font
@@ -1169,7 +1599,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "iclr:AMASS_XT60PW-M"
+		(property "Footprint" "AMASS_XT60PW-M"
 			(at 161.29 78.74 0)
 			(effects
 				(font
@@ -1246,7 +1676,7 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -1328,7 +1758,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31674377-d3bf-44d5-922d-6b05c94c30ce")
-		(property "Reference" "JP6"
+		(property "Reference" "JP3"
 			(at 138.43 97.7899 90)
 			(effects
 				(font
@@ -1383,7 +1813,7 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "JP6")
+					(reference "JP3")
 					(unit 1)
 				)
 			)
@@ -1531,7 +1961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8342a7ab-5971-411d-8846-7523817f82c8")
-		(property "Reference" "JP4"
+		(property "Reference" "JP1"
 			(at 121.92 97.7899 90)
 			(effects
 				(font
@@ -1586,14 +2016,14 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "JP4")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "XT60PW-M_1")
+		(lib_name "XT60PW-M_2")
 		(lib_id "iclr:XT60PW-M")
 		(at 96.52 78.74 90)
 		(unit 1)
@@ -1603,7 +2033,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ceac724-d502-4466-8315-822cf7c52816")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 100.33 77.4699 90)
 			(effects
 				(font
@@ -1621,7 +2051,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "iclr:AMASS_XT60PW-M"
+		(property "Footprint" "AMASS_XT60PW-M"
 			(at 96.52 78.74 0)
 			(effects
 				(font
@@ -1698,7 +2128,7 @@
 		(instances
 			(project ""
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
@@ -1779,7 +2209,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b19f2a36-42ed-43e4-8b93-f74b9e9f132f")
-		(property "Reference" "JP5"
+		(property "Reference" "JP2"
 			(at 126.746 86.868 0)
 			(effects
 				(font
@@ -1832,7 +2262,7 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "JP5")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -2016,7 +2446,7 @@
 		)
 	)
 	(symbol
-		(lib_name "XT60PW-M_1")
+		(lib_name "XT60PW-M_4")
 		(lib_id "iclr:XT60PW-M")
 		(at 139.7 78.74 90)
 		(unit 1)
@@ -2026,7 +2456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3a6ea25-9d2c-4ca8-8429-507dbf2a4057")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 143.51 77.4699 90)
 			(effects
 				(font
@@ -2044,7 +2474,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "iclr:AMASS_XT60PW-M"
+		(property "Footprint" "AMASS_XT60PW-M"
 			(at 139.7 78.74 0)
 			(effects
 				(font
@@ -2121,14 +2551,14 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_name "XT60PW-M_1")
+		(lib_name "XT60PW-M_3")
 		(lib_id "iclr:XT60PW-M")
 		(at 118.11 78.74 90)
 		(unit 1)
@@ -2138,7 +2568,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4ef20f2-a5b7-43e8-aa02-9c7821aa1c02")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 121.92 77.4699 90)
 			(effects
 				(font
@@ -2156,7 +2586,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "iclr:AMASS_XT60PW-M"
+		(property "Footprint" "AMASS_XT60PW-M"
 			(at 118.11 78.74 0)
 			(effects
 				(font
@@ -2224,16 +2654,16 @@
 				(hide yes)
 			)
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "a7c524d9-d263-42d8-8b26-2057965e12cc")
 		)
-		(pin "1"
+		(pin "2"
 			(uuid "f44f3054-c880-444d-95c9-3a256e81b5fa")
 		)
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
