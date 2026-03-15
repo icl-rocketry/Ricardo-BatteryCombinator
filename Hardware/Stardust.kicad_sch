@@ -1071,32 +1071,32 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "iclr:XT60PW-M"
+		(symbol "iclr:XT60PW-F"
 			(pin_names
 				(offset 1.016)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
-			(property "Reference" "J5"
-				(at 6.35 2.5401 0)
+			(property "Reference" "J"
+				(at -5.08 6.35 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left bottom)
 				)
 			)
-			(property "Value" "XT60PW-M"
-				(at 6.35 0.0001 0)
+			(property "Value" "XT60PW-F"
+				(at -5.08 -8.89 0)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left)
+					(justify left top)
 				)
 			)
-			(property "Footprint" "iclr:AMASS_XT60PW-M"
+			(property "Footprint" "AMASS_XT60PW-F"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1124,27 +1124,17 @@
 					(hide yes)
 				)
 			)
-			(property "STANDARD" "Manufacturer recommendations"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
-			(property "MANUFACTURER" "AMASS"
-				(at 0 0 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify bottom)
-					(hide yes)
-				)
-			)
 			(property "PARTREV" "V1.2"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
 				(at 0 0 0)
 				(effects
 					(font
@@ -1164,9 +1154,19 @@
 					(hide yes)
 				)
 			)
-			(symbol "XT60PW-M_0_0"
+			(property "MANUFACTURER" "AMASS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+					(hide yes)
+				)
+			)
+			(symbol "XT60PW-F_0_0"
 				(rectangle
-					(start -5.08 -2.54)
+					(start -5.08 -7.62)
 					(end 5.08 5.08)
 					(stroke
 						(width 0.254)
@@ -1176,12 +1176,10 @@
 						(type background)
 					)
 				)
-			)
-			(symbol "XT60PW-M_1_0"
 				(pin passive line
 					(at -10.16 2.54 0)
 					(length 5.08)
-					(name "+"
+					(name "1"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1199,7 +1197,7 @@
 				(pin passive line
 					(at -10.16 0 0)
 					(length 5.08)
-					(name "-"
+					(name "2"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1207,6 +1205,42 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -5.08 0)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -5.08 0)
+					(length 5.08)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "S2"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -1285,6 +1319,10 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d0366549-22f9-478b-95d8-d35d2f00cf89")
+	)
+	(no_connect
+		(at 167.64 113.03)
+		(uuid "5405d567-7a64-4cb6-bc36-1d051e205fc9")
 	)
 	(no_connect
 		(at 222.25 105.41)
@@ -1581,7 +1619,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1761d2e0-b6b7-42ff-9341-e0d879f9d07e")
-		(property "Reference" "J3"
+		(property "Reference" "J4"
 			(at 165.1 77.4699 90)
 			(effects
 				(font
@@ -1676,7 +1714,7 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J3")
+					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -1814,6 +1852,123 @@
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
 					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "iclr:XT60PW-F")
+		(at 177.8 107.95 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "466d753a-c039-444b-9878-3ce3ad623160")
+		(property "Reference" "J5"
+			(at 184.15 107.9499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "XT60PW-F"
+			(at 184.15 110.4899 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "AMASS_XT60PW-F"
+			(at 177.8 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PARTREV" "V1.2"
+			(at 177.8 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 177.8 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "8.4 mm"
+			(at 177.8 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(property "MANUFACTURER" "AMASS"
+			(at 177.8 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+				(hide yes)
+			)
+		)
+		(pin "S1"
+			(uuid "1a665d8f-9605-4a2f-ace6-4ee1e88f83f8")
+		)
+		(pin "S2"
+			(uuid "bd880785-f56c-42fb-ab8a-b74f5356244e")
+		)
+		(pin "1"
+			(uuid "db3990c0-6eaf-45ff-b072-9acb8a4d2502")
+		)
+		(pin "2"
+			(uuid "3397d42f-4c68-48be-a91c-f70ae983ef1d")
+		)
+		(instances
+			(project ""
+				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -2033,7 +2188,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ceac724-d502-4466-8315-822cf7c52816")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 100.33 77.4699 90)
 			(effects
 				(font
@@ -2128,7 +2283,7 @@
 		(instances
 			(project ""
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
@@ -2335,117 +2490,6 @@
 		)
 	)
 	(symbol
-		(lib_id "iclr:XT60PW-M")
-		(at 177.8 107.95 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d049f7e1-861a-455a-bb07-a7249d98fd38")
-		(property "Reference" "J5"
-			(at 184.15 105.4099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "XT60PW-M"
-			(at 184.15 107.9499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "iclr:AMASS_XT60PW-M"
-			(at 177.8 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" ""
-			(at 177.8 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "STANDARD" "Manufacturer recommendations"
-			(at 177.8 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MANUFACTURER" "AMASS"
-			(at 177.8 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "PARTREV" "V1.2"
-			(at 177.8 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "8.4 mm"
-			(at 177.8 107.95 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "e35358b4-95d8-4a9b-a370-a31f9f0f92cd")
-		)
-		(pin "1"
-			(uuid "d6219659-3584-497d-a222-1418a97ad5d6")
-		)
-		(instances
-			(project "Stardust"
-				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "XT60PW-M_4")
 		(lib_id "iclr:XT60PW-M")
 		(at 139.7 78.74 90)
@@ -2456,7 +2500,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e3a6ea25-9d2c-4ca8-8429-507dbf2a4057")
-		(property "Reference" "J4"
+		(property "Reference" "J3"
 			(at 143.51 77.4699 90)
 			(effects
 				(font
@@ -2551,7 +2595,7 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J4")
+					(reference "J3")
 					(unit 1)
 				)
 			)
@@ -2568,7 +2612,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e4ef20f2-a5b7-43e8-aa02-9c7821aa1c02")
-		(property "Reference" "J1"
+		(property "Reference" "J2"
 			(at 121.92 77.4699 90)
 			(effects
 				(font
@@ -2663,7 +2707,7 @@
 		(instances
 			(project "Stardust"
 				(path "/1b8afa48-ee77-438c-b3c7-15614a5405cb"
-					(reference "J1")
+					(reference "J2")
 					(unit 1)
 				)
 			)
